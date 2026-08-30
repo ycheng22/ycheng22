@@ -50,7 +50,6 @@ Here are some ideas to get you started:
   <img width=20% src="./img/AWS_SAA.png">
   <img width=20% src="./img/AWS_DVA.png">
   <img width=20% src="./img/AWS_Practitioner.png">
-  <img width=20% src="./img/CFA_1.png">
 
 </p>
 
