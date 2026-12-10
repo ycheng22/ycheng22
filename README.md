@@ -93,6 +93,11 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/ycheng22/Courses_"><img src="https://img.shields.io/badge/Courses-64748b?style=flat-square&logo=bookstack&logoColor=white" alt="Courses"></a>
+  <a href="https://github.com/ycheng22/Projects"><img src="https://img.shields.io/badge/Legacy%20Projects-64748b?style=flat-square&logo=github&logoColor=white" alt="Legacy Projects"></a>
+</p>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
