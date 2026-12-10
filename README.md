@@ -1,12 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&color=0:0ea5e9,100:6366f1&text=Hi,%20I'm%20YC&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer&descSize=22&descAlignY=58&animation=fadeIn" alt="Hi, I'm YC: AI Engineer" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://ycheng22.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+retrieval+%C2%B7+post-training;Ph.D.+Physics+%C2%B7+M.S.+CS+%40+Georgia+Tech;Ph.D.+student+in+AI;4%2B+years+of+production+software+in+auto+finance" alt="LLM agents · retrieval · post-training">
-  </a>
+  <img src="./img/header.svg" alt="Hi, I'm YC. AI Engineer." width="100%">
 </p>
 
 <p align="center">
@@ -39,8 +33,8 @@
       <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run">
     </td>
     <td width="33%" valign="top">
-      <img src="./img/projects/doc-parser.png" alt="doc-parser" width="100%">
-      <h3>doc-parser</h3>
+      <a href="https://github.com/ycheng22/doc-parser"><img src="./img/projects/doc-parser.png" alt="doc-parser" width="100%"></a>
+      <h3><a href="https://github.com/ycheng22/doc-parser">doc-parser</a></h3>
       📄 Financial documents → answers<br>
       🎯 Confidence + source for each<br><br>
       <img src="https://img.shields.io/badge/status-in%20progress-facc15?style=flat-square" alt="In progress">
@@ -160,4 +154,4 @@
   <img src="./img/AWS_Practitioner.png" alt="AWS Certified Cloud Practitioner" width="110">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0ea5e9,100:6366f1" alt="" width="100%">
+<img src="./img/footer.svg" alt="" width="100%">
