@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="./img/header.svg" alt="Hi, I'm YC. AI Engineer." width="100%">
+  <img src="./img/header.svg" alt="Hi, I'm YC. AI/Software Engineer." width="100%">
 </p>
 
 <p align="center">
